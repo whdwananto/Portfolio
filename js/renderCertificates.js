@@ -20,7 +20,7 @@ export function renderCertificates() {
 
                 return `
             <div class="col-md-4 d-flex">
-                <div class="card-theme h-120">
+                <div class="card-theme">
                     <img
                         src="${cert.url}"
                         class="card-img-top certificate-img"

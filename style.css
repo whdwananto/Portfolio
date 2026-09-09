@@ -12,17 +12,21 @@ section {
 }
 
 :root {
-   
-    /* LIGHT MODE (muted, not bright white) */
-    --bg-color: 
-#ffffff;      /* slate terang */
-    --text-color: #0f172a;    /* tetap navy seperti dark mode */
 
-    --card-color: 
-#f9f9f9;    /* sedikit lebih terang dari bg */
+    /* LIGHT MODE (muted, not bright white) */
+    --bg-color:
+        #ffffff;
+    /* slate terang */
+    --text-color: #0f172a;
+    /* tetap navy seperti dark mode */
+
+    --card-color:
+        #f9f9f9;
+    /* sedikit lebih terang dari bg */
     --card-text: #0f172a;
 
-    --nav-bg: #303030; /* nyambung ke bg */
+    --nav-bg: #303030;
+    /* nyambung ke bg */
 
     --primary: #0dcaf0;
 
@@ -71,21 +75,20 @@ body {
 }
 
 .btn-cv {
-  background: transparent;
+    background: transparent;
     color: var(--text-color);
     border: 1px solid var(--primary);
     transition: 0.3s ease;
 }
 
 .btn-cv:hover {
-       background: var(--primary);
+    background: var(--primary);
     color: #0f172a;
     border: 1px solid transparent;
-   
+
 }
 
 .card-img-top {
-    height: 220px;
     object-fit: contain;
 }
 
@@ -96,11 +99,11 @@ body {
     border-radius: 24px;
     padding: 40px;
     text-align: center;
+    height: 100%;
     box-shadow: 0 0 40px rgba(56, 189, 248, .15);
 }
 
 .certificate-img {
-    height: 220px;
     object-fit: cover;
 }
 
@@ -117,14 +120,14 @@ body {
 }
 
 .feature-card {
-     background: var(--card-color) !important;
+    background: var(--card-color) !important;
     color: var(--card-text) !important;
     border: none;
     border-radius: 15px;
 }
 
 .form-control {
-   background: var(--card-color) !important;
+    background: var(--card-color) !important;
     color: var(--card-text) !important;
     border: none;
 }
@@ -184,7 +187,7 @@ body {
 }
 
 .project-card {
-     background: var(--card-color) !important;
+    background: var(--card-color) !important;
     color: var(--card-text) !important;
     border: none;
     transition: .4s;
@@ -222,7 +225,7 @@ body {
 }
 
 .skill-card {
-     background: var(--card-color) !important;
+    background: var(--card-color) !important;
     color: var(--card-text) !important;
     border: none;
     transition: .3s;
@@ -234,14 +237,14 @@ body {
 }
 
 .social a {
-     color: var(--text-color);
+    color: var(--text-color);
     font-size: 1.8rem;
     margin-right: 15px;
     transition: .3s;
 }
 
 .social a:hover {
-  color: var(--primary);
+    color: var(--primary);
 }
 
 .stats {
@@ -251,7 +254,7 @@ body {
 }
 
 .stats h2 {
-     color: var(--primary);
+    color: var(--primary);
     font-weight: bold;
 }
 
@@ -281,15 +284,15 @@ body {
 }
 
 .top-controls .btn {
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
     color: var(--text-color);
 }
 
 .welcome-badge {
-    font-size: 1.5rem; 
-    padding: 0.5rem 1rem; 
-    margin-bottom: 1rem; 
+    font-size: 1.5rem;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
     background: var(--primary);
     color: black;
 }

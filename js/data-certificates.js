@@ -32,11 +32,7 @@ export const certificates = [
             en: "Ministry of Manpower of the Republic of Indonesia • 2026",
             id: "Kementerian Ketenagakerjaan Republik Indonesia • 2026"
         },
-        status: {
-            en: "Completed, certificate to be issued",
-            id: "Selesai, sertifikat akan diterbitkan"
-        },
-        url: "assets/certificate-pending.png",
+        url: "assets/Sertifikat-WAHYU DWI ANANTO.jpg",
         alt: "Fire Safety Officer (OSH/K3 Fire Safety) - Ministry of Manpower of the Republic of Indonesia"
     },
 ];

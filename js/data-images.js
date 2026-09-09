@@ -80,6 +80,7 @@ const projectImages = {
         "../assets/task-manager/task-10.jpeg",
     ],
     bank_sampah_app: [
+        "../assets/bank-sampah-app/bank.png",
         "../assets/bank-sampah-app/bank-1.png",
         "../assets/bank-sampah-app/bank-2.png",
         "../assets/bank-sampah-app/bank-3.png",
