@@ -45,6 +45,54 @@ const LANG = {
         documentation: "Dokumentasi",
         demo: "Lihat Demo Langsung",
 
+        experience: "Pengalaman",
+        experience_desc: "Pengalaman profesional dan proyek yang pernah saya kerjakan.",
+
+        experience_operator_title: "Operator Teknis Pilkades Digital",
+        experience_operator_organization: "PT. Bentang Inspirasi Teknologi",
+        experience_operator_period: "November 2026",
+        experience_operator_type: "Technical Operator",
+        experience_operator_description: "Mengoperasikan dan memastikan sistem Pilkades Digital berjalan dengan baik selama proses pemilihan di 4 TPS dengan total sekitar 2.000 pemilih.",
+        experience_operator_responsibility_1: "Mengoperasikan dan memastikan sistem Pilkades Digital berjalan dengan baik.",
+        experience_operator_responsibility_2: "Melakukan troubleshooting terhadap kendala teknis pada perangkat selama pelaksanaan pemilihan.",
+        experience_operator_responsibility_3: "Memberikan dukungan teknis kepada petugas dan pengguna terkait penggunaan sistem Pilkades Digital.",
+
+        experience_bank_title: "Website Bank Sampah Umum Padat Karya RW 26 Pekayon",
+        experience_bank_organization: "Project",
+        experience_bank_period: "Juli 2026 - Agustus 2026",
+        experience_bank_type: "Web Development Project",
+        experience_bank_description: "Website untuk membantu pengelolaan data dan aktivitas operasional bank sampah.",
+        experience_bank_responsibility_1: "Mengembangkan antarmuka dan fitur aplikasi menggunakan React.js.",
+        experience_bank_responsibility_2: "Melakukan migrasi dan pengelolaan data dari Google Sheets ke Firebase menggunakan Google Apps Script.",
+        experience_bank_responsibility_3: "Berkoordinasi dengan pengguna untuk memahami kebutuhan dan mengembangkan fitur sesuai kebutuhan operasional.",
+
+        experience_bangkit_title: "Kohort Pengembangan Mobile",
+        experience_bangkit_organization: "Bangkit Academy (Google, GoTo, Traveloka)",
+        experience_bangkit_period: "Oktober 2023 - Januari 2024",
+        experience_bangkit_type: "Peserta Studi Independen MSIB 5",
+        experience_bangkit_description: "Program pelatihan intensif Android Development dengan fokus pada pengembangan aplikasi Android.",
+        experience_bangkit_responsibility_1: "Menyelesaikan program pelatihan intensif Android Development.",
+        experience_bangkit_responsibility_2: "Mengembangkan aplikasi Android menggunakan Kotlin dan mengintegrasikan REST API.",
+        experience_bangkit_responsibility_3: "Berkolaborasi dengan tim Cloud Computing dan Machine Learning dalam pengembangan Denting Apps.",
+
+        experience_denting_title: "Denting Apps",
+        experience_denting_organization: "Bangkit Academy",
+        experience_denting_period: "Oktober 2023 - Desember 2023",
+        experience_denting_type: "Android Development Project",
+        experience_denting_description: "Aplikasi Android deteksi risiko stunting pada anak yang dikembangkan dalam program Bangkit Academy.",
+        experience_denting_responsibility_1: "Mengembangkan fitur aplikasi Android menggunakan Kotlin.",
+        experience_denting_responsibility_2: "Mengintegrasikan REST API untuk menghubungkan aplikasi Android dengan backend bersama tim Machine Learning dan Cloud Computing.",
+        experience_denting_responsibility_3: "Bekerja dalam tim untuk menghasilkan solusi teknologi yang bermanfaat.",
+
+        experience_bunda_title: "Bunda Laundry Application",
+        experience_bunda_organization: "Independent Project",
+        experience_bunda_period: "Project",
+        experience_bunda_type: "Android Development Project",
+        experience_bunda_description: "Aplikasi Android manajemen laundry yang dikembangkan secara independen untuk proyek akhir skripsi.",
+        experience_bunda_responsibility_1: "Mengembangkan aplikasi Android menggunakan Kotlin dan Firebase.",
+        experience_bunda_responsibility_2: "Mengimplementasikan fitur manajemen pelanggan, transaksi, dan pemrosesan pesanan.",
+        experience_bunda_responsibility_3: "Mengelola seluruh siklus pengembangan aplikasi mulai dari analisis kebutuhan, perancangan, implementasi, hingga pengujian.",
+
         app_task_manager: "Aplikasi Task Manager",
         app_task_manager_summary: "Aplikasi Manajemen Tugas Offline",
         app_task_manager_desc: "Sebuah aplikasi manajemen tugas berbasis Flutter yang dirancang untuk membantu pengguna mengelola aktivitas sehari-hari secara efisien. Aplikasi ini bekerja sepenuhnya secara offline menggunakan Hive sebagai local database, serta dilengkapi dashboard interaktif, statistik tugas, backup & restore data, pengaturan profil, dan pengingat tugas.",
@@ -444,6 +492,54 @@ const LANG = {
         documentation: "Documentation",
         demo: "See Live Demo",
 
+        experience: "Experience",
+        experience_desc: "Professional experiences and projects I have worked on.",
+
+        experience_operator_title: "Digital Village Election Technical Operator",
+        experience_operator_organization: "PT. Bentang Inspirasi Teknologi",
+        experience_operator_period: "November 2026",
+        experience_operator_type: "Technical Operator",
+        experience_operator_description: "Operated and ensured the Digital Village Election system ran properly during the election process across 4 polling stations with approximately 2,000 voters.",
+        experience_operator_responsibility_1: "Operated and ensured the Digital Village Election system ran properly.",
+        experience_operator_responsibility_2: "Troubleshot technical issues with devices during the election process.",
+        experience_operator_responsibility_3: "Provided technical support to officers and users regarding the Digital Village Election system.",
+
+        experience_bank_title: "Padat Karya 026 Waste Bank Website",
+        experience_bank_organization: "Project",
+        experience_bank_period: "July 2026 - August 2026",
+        experience_bank_type: "Web Development Project",
+        experience_bank_description: "A website developed to support waste bank data management and operational activities.",
+        experience_bank_responsibility_1: "Developed the application interface and features using React.js.",
+        experience_bank_responsibility_2: "Migrated and managed data from Google Sheets to Firebase using Google Apps Script.",
+        experience_bank_responsibility_3: "Collaborated with users to understand requirements and develop features according to operational needs.",
+
+        experience_bangkit_title: "Mobile Development Cohort",
+        experience_bangkit_organization: "Bangkit Academy (Google, GoTo, Traveloka)",
+        experience_bangkit_period: "October 2023 - January 2024",
+        experience_bangkit_type: "MSIB 5 Independent Study Participant",
+        experience_bangkit_description: "An intensive Android Development training program focused on Android application development.",
+        experience_bangkit_responsibility_1: "Completed an intensive Android Development training program.",
+        experience_bangkit_responsibility_2: "Developed Android applications using Kotlin and integrated REST APIs.",
+        experience_bangkit_responsibility_3: "Collaborated with Cloud Computing and Machine Learning teams in developing Denting Apps.",
+
+        experience_denting_title: "Denting Apps",
+        experience_denting_organization: "Bangkit Academy",
+        experience_denting_period: "October 2023 - December 2023",
+        experience_denting_type: "Android Development Project",
+        experience_denting_description: "An Android application for detecting stunting risk in children developed as part of the Bangkit Academy program.",
+        experience_denting_responsibility_1: "Developed Android application features using Kotlin.",
+        experience_denting_responsibility_2: "Integrated REST API to connect the Android application with the backend alongside the Machine Learning and Cloud Computing teams.",
+        experience_denting_responsibility_3: "Worked collaboratively to deliver a useful technology solution.",
+
+        experience_bunda_title: "Bunda Laundry Application",
+        experience_bunda_organization: "Independent Project",
+        experience_bunda_period: "Project",
+        experience_bunda_type: "Android Development Project",
+        experience_bunda_description: "An Android laundry management application independently developed as a thesis final project.",
+        experience_bunda_responsibility_1: "Developed an Android application using Kotlin and Firebase.",
+        experience_bunda_responsibility_2: "Implemented customer management, transaction, and order processing features.",
+        experience_bunda_responsibility_3: "Managed the entire application development lifecycle from requirements analysis, design, implementation, to testing.",
+
         app_task_manager: "Task Manager Application",
         app_task_manager_summary: "Offline Task Management Application",
         app_task_manager_desc: "A Flutter-based task management application designed to help users organize and manage their daily activities efficiently. The application works entirely offline using Hive as its local database and includes an interactive dashboard, task statistics, data backup & restore, profile settings, and task reminders.",
@@ -823,6 +919,10 @@ function applyLang(lang) {
 
     if (typeof renderProjects === "function") {
         renderProjects();
+    }
+
+    if (typeof renderExperiences === "function") {
+        renderExperiences();
     }
 }
 

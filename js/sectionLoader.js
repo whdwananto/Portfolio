@@ -3,6 +3,7 @@ import { renderCertificates } from "./data-render/renderCertificates.js";
 import { initImagePreview } from "./imagePreview.js";
 import { renderSkills, renderTools } from "./data-render/renderSkills.js";
 import { renderProjects } from "./data-render/renderProjects.js";
+import { renderExperiences } from "./data-render/renderExperiences.js";
 
 async function loadSections() {
     const sections = document.querySelectorAll("[data-section]");
@@ -34,6 +35,7 @@ async function loadSections() {
     renderSkills();
     renderTools();
     renderProjects();
+    renderExperiences();
     initImagePreview();
 }
 

@@ -495,6 +495,196 @@ section h2::after {
 
 
 /* =========================
+   EXPERIENCE
+========================= */
+
+.experience-list {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.experience-list::before {
+    content: "";
+
+    position: absolute;
+    top: 35px;
+    bottom: 35px;
+    left: 27px;
+
+    width: 2px;
+
+    background: var(--line);
+}
+
+.experience-item {
+    position: relative;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+
+    margin-bottom: 35px;
+}
+
+.experience-icon {
+    width: 56px;
+    height: 56px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--surface-solid);
+    color: var(--primary);
+
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+
+    font-size: 1.3rem;
+
+    z-index: 1;
+}
+
+.experience-card {
+    flex: 1;
+
+    padding: 28px;
+
+    text-align: left;
+}
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+
+    margin-bottom: 15px;
+}
+
+.experience-header h4 {
+    color: var(--text-color);
+
+    font-size: 1.2rem;
+    font-weight: 800;
+
+    margin-bottom: 7px;
+}
+
+.experience-header h6 {
+    color: var(--primary);
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    margin-bottom: 0;
+}
+
+.experience-date {
+    flex-shrink: 0;
+
+    padding: 7px 12px;
+
+    background: var(--bg-soft);
+    color: var(--muted);
+
+    border: 1px solid var(--line);
+    border-radius: 8px;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.experience-type {
+    display: inline-block;
+
+    margin-bottom: 15px;
+
+    color: var(--primary-2);
+
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.experience-card p,
+.experience-card li {
+    color: var(--muted);
+
+    font-size: 0.93rem;
+    line-height: 1.7;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.experience-card li {
+    margin-bottom: 7px;
+}
+
+.experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.experience-tags span {
+    padding: 7px 11px;
+
+    background: rgba(124, 108, 255, 0.10);
+    color: var(--text-color);
+
+    border: 1px solid var(--line);
+    border-radius: 8px;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+/* =========================
+   EXPERIENCE RESPONSIVE
+========================= */
+
+@media (max-width: 576px) {
+    .experience-list::before {
+        left: 19px;
+    }
+
+    .experience-item {
+        gap: 14px;
+    }
+
+    .experience-icon {
+        width: 40px;
+        height: 40px;
+
+        font-size: 1rem;
+    }
+
+    .experience-card {
+        padding: 20px 16px;
+    }
+
+    .experience-header {
+        flex-direction: column;
+    }
+
+    .experience-header h4 {
+        font-size: 1.05rem;
+    }
+}
+
+
+/* =========================
    CERTIFICATE
 ========================= */
 #certificateList>div {
