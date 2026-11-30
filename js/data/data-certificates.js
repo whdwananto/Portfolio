@@ -24,14 +24,8 @@ export const certificates = [
         alt: "RTIK Berkreasi - Webinar Digital Culture"
     },
     {
-        title: {
-            en: "Fire Safety Officer (OSH/K3 Fire Safety)",
-            id: "Petugas Peran Kebakaran (K3 Kebakaran)"
-        },
-        issuer: {
-            en: "Ministry of Manpower of the Republic of Indonesia • 2026",
-            id: "Kementerian Ketenagakerjaan Republik Indonesia • 2026"
-        },
+        title: "Petugas Peran Kebakaran (K3 Kebakaran)",
+        issuer: "Kementerian Ketenagakerjaan Republik Indonesia • 2026",
         url: "assets/Sertifikat-WAHYU DWI ANANTO.jpg",
         alt: "Fire Safety Officer (OSH/K3 Fire Safety) - Ministry of Manpower of the Republic of Indonesia"
     },

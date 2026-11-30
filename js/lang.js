@@ -14,17 +14,18 @@ const LANG = {
         tools: "Alat",
         education: "Pendidikan",
         project: "Project",
+        project_desc: "Beberapa project yang mewakili pengalaman saya dalam pengembangan aplikasi mobile dan website.",
         certificates: "Sertifikat",
         contact: "Kontak",
         hero_title: "Halo, Saya ",
-        hero_desc: "Lulusan baru Informatika dengan minat yang kuat di bidang teknologi dan pengembangan sistem. Memiliki pengalaman mengerjakan berbagai proyek selama masa perkuliahan yang membantu mengasah kemampuan pemecahan masalah, analisis, dan kerja sama tim. Siap berkembang, berkontribusi, dan menghadapi tantangan baru di lingkungan kerja profesional.",
+        hero_desc: "Lulusan S1 Informatika yang tertarik pada pengembangan aplikasi mobile dan website. Berpengalaman mengembangkan aplikasi menggunakan Flutter, React Native, Kotlin, Java, serta teknologi web.",
         btn_project: "Lihat Project",
         btn_cv: "Download CV",
         about_me: "Tentang saya",
-        about_me_desc: "Saya merupakan lulusan Program Studi Informatika Universitas Singaperbangsa Karawang. Selama masa perkuliahan, saya mempelajari berbagai bidang teknologi informasi, mulai dari pemrograman, pengembangan aplikasi, basis data, hingga analisis dan perancangan sistem.\n\nSaya memiliki kemampuan dalam menggunakan beberapa teknologi dan bahasa pemrograman seperti HTML, CSS, JavaScript, PHP, Laravel, React Native, React.js, Python, MySQL, Flutter, Dart, Android Studio, Firebase, SQLite, Git, GitHub, Figma.. Selain itu, saya telah mengerjakan berbagai proyek akademik maupun proyek pribadi yang membantu meningkatkan kemampuan teknis dan pemecahan masalah.\n\nSaya merupakan pribadi yang memiliki semangat belajar tinggi, mampu bekerja secara individu maupun dalam tim, memiliki kemampuan komunikasi yang baik, serta mampu beradaptasi dengan lingkungan dan teknologi baru. Dengan bekal pengetahuan dan pengalaman yang dimiliki, saya siap mengembangkan karier di bidang teknologi informasi dan memberikan kontribusi positif bagi perusahaan.",
+        about_me_desc: "Saya adalah lulusan S1 Informatika dengan ketertarikan pada software development. Saya senang membangun aplikasi yang fungsional, rapi, dan mudah digunakan, serta terus mengembangkan kemampuan di bidang mobile dan web development.",
         informatics: "Informatika",
         informatics_desc: "Mempelajari berbagai bidang teknologi informasi, mulai dari pemrograman, pengembangan aplikasi, basis data, hingga analisis dan perancangan sistem.",
-        science: "Ilmu Pengetahuan Alam",
+        science: "MIPA (Matematika dan Ilmu Pengetahuan Alam)",
         science_desc: "Mempelajari matematika, fisika, kimia, dan biologi.",
         certificates_preview: "Lihat Sertifikat",
         certificates_status_pending: "Selesai, sertifikat akan diterbitkan",
@@ -391,6 +392,10 @@ const LANG = {
                 desc: "Dibangun menggunakan React Native dan Zustand dengan struktur modular sehingga mudah dikembangkan, dipelihara, dan diperluas."
             },
         ],
+
+        app_quran: "Aplikasi Al-Qur'an",
+        app_quran_summary: "Aplikasi Al-Qur'an digital modern",
+        app_quran_status: "🚧 Dalam Pengembangan",
     },
 
     en: {
@@ -408,14 +413,15 @@ const LANG = {
         tools: "Tools",
         education: "Education",
         project: "Projects",
+        project_desc: "Selected projects that represent my experience in mobile and web development.",
         certificates: "Certifications",
         contact: "Contact",
         hero_title: "Hello, I'm ",
-        hero_desc: "Fresh Informatics graduate with a strong interest in technology and system development. Have experience working on various projects during college that helped sharpen problem-solving, analytical, and teamwork skills. Ready to grow, contribute, and face new challenges in a professional work environment.",
+        hero_desc: "Informatics graduate interested in mobile application and web development. Experienced in building applications with Flutter, React Native, Kotlin, Java, and modern web technologies.",
         btn_project: "View Projects",
         btn_cv: "Download CV",
         about_me: "About me",
-        about_me_desc: "I am a graduate of the Informatics Study Program at Universitas Singaperbangsa Karawang. During my studies, I gained knowledge in various areas of information technology, including programming, application development, databases, and systems analysis and design.\n\nI have experience working with several technologies and programming languages such as HTML, CSS, JavaScript, PHP, Laravel,  React Native, React.js, Python, MySQL, Flutter, Dart, Android Studio, Firebase, SQLite, Git, GitHub, and Figma. In addition, I have completed various academic and personal projects that have strengthened my technical expertise and problem-solving abilities.\n\nI am a highly motivated individual with a strong willingness to learn, capable of working both independently and collaboratively in a team. I possess good communication skills and can quickly adapt to new environments and technologies. With the knowledge and experience I have gained, I am ready to build my career in the field of information technology and contribute positively to an organization.",
+        about_me_desc: "I am an Informatics graduate with a strong interest in software development. I enjoy building functional, clean, and user-friendly applications while continuously improving my skills in mobile and web development.",
         informatics: "Informatics",
         informatics_desc: "Studying various fields of information technology, ranging from programming, application development, databases, to system analysis and design.",
         science: "Sciences",
@@ -785,6 +791,10 @@ const LANG = {
                 desc: "Built with React Native and Zustand using separate screens, components, models, utilities, and storage services for a scalable and maintainable structure."
             },
         ],
+
+        app_quran: "Qur'an Application",
+        app_quran_summary: "A modern digital Qur'an application",
+        app_quran_status: "🚧 In Development",
     },
 };
 
@@ -809,6 +819,10 @@ function applyLang(lang) {
             lang,
             document.body.dataset.feature
         );
+    }
+
+    if (typeof renderProjects === "function") {
+        renderProjects();
     }
 }
 

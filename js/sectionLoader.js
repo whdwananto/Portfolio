@@ -1,7 +1,8 @@
 import { updateVisitorName } from "./visitor.js";
-import { renderCertificates } from "./renderCertificates.js";
+import { renderCertificates } from "./data-render/renderCertificates.js";
 import { initImagePreview } from "./imagePreview.js";
-import { renderSkills, renderTools } from "./renderSkills.js";
+import { renderSkills, renderTools } from "./data-render/renderSkills.js";
+import { renderProjects } from "./data-render/renderProjects.js";
 
 async function loadSections() {
     const sections = document.querySelectorAll("[data-section]");
@@ -32,6 +33,7 @@ async function loadSections() {
     renderCertificates();
     renderSkills();
     renderTools();
+    renderProjects();
     initImagePreview();
 }
 
